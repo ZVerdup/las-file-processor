@@ -1,0 +1,6 @@
+*.las
+*.LAS
+*_data.csv
+*_report.md
+__pycache__/
+*.pyc
